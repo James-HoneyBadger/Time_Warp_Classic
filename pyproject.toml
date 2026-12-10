@@ -34,10 +34,10 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/James-HoneyBadger/Time_Warp_Classic"
-Documentation = "https://github.com/James-HoneyBadger/Time_Warp_Classic/tree/main/docs"
-Repository = "https://github.com/James-HoneyBadger/Time_Warp_Classic.git"
-Issues = "https://github.com/James-HoneyBadger/Time_Warp_Classic/issues"
+Homepage = "https://github.com/HoneyBadgerUniverseLLC/Time_Warp_Classic"
+Documentation = "https://github.com/HoneyBadgerUniverseLLC/Time_Warp_Classic/tree/main/docs"
+Repository = "https://github.com/HoneyBadgerUniverseLLC/Time_Warp_Classic.git"
+Issues = "https://github.com/HoneyBadgerUniverseLLC/Time_Warp_Classic/issues"
 
 [project.scripts]
 timewarp = "Time_Warp:main"
